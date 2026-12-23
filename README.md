@@ -3,7 +3,7 @@
 A Stellaris mod for one giant crossover galaxy: Star Trek, Star Wars, Warhammer 40,000 and more, each
 with its own technology tree, playing in the same game as the base-game empires.
 
-Built for Stellaris 4.6. Version 0.3.0. Loads and starts a game with 78 Workshop mods; long play is untested.
+Built for Stellaris 4.6. Version 0.3.0. Version 0.2.x loaded and started a game on 4.5 with 78 Workshop mods; 0.3.0 is rebuilt for 4.6 and not yet run in the game.
 
 ## What it does today
 
