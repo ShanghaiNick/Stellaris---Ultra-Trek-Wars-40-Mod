@@ -1,0 +1,48 @@
+[h1]Starhammer[/h1]
+One giant crossover galaxy: Star Trek, Star Wars and Warhammer 40,000 empires in the same game as the base-game empires, each franchise researching its own weapons.
+
+Built for Stellaris 4.6. Early version: it loads and runs, but balance and long games are not yet tested. Reports welcome.
+
+[h2]What it does[/h2]
+[list]
+[*][b]A weapon tree per franchise.[/b] Three new origins: [i]Final Frontier[/i] (Star Trek), [i]A Galaxy Far, Far Away[/i] (Star Wars) and [i]In the Grim Darkness[/i] (Warhammer 40,000). Each gives 48 weapon technologies and 83 weapons of its own, from Phase Cannons to Transphasic Torpedoes, from Laser Cannons to the Composite Superlaser.
+[*][b]Trees stay separate.[/b] Franchise empires stop rolling the base-game weapon lines above the starting tier. Base-game empires keep the normal tree and never roll franchise weapons.
+[*][b]26 ready-made empires.[/b] Federation, Klingons, Romulans, Cardassians, Dominion, Ferengi, Borg, Vulcans, Terran Empire; Galactic Empire, Rebel Alliance, Republic, Separatists, Mandalorians, Sith Empire, Zann Consortium; Imperium of Man, Adeptus Mechanicus, Chaos, Necrons, Tyranids; plus Tau'ri, Wraith, Ori, Lanteans and the Earth Defense Force on the base tree.
+[*][b]More say in research.[/b] Six research options per area instead of three, and three new policies (Physics, Society and Engineering Research Focus) open to every empire from day one: pick a field and it is drawn at four times its normal weight.
+[*][b]A little more speed.[/b] The game runs six simulation steps per frame instead of two; about 10% more game days per second in a 1000-star test.
+[*][b]Its own main menu.[/b]
+[/list]
+
+[h2]Required for the ready-made empires[/h2]
+This mod contains no ship models. Each ready-made empire uses the ship look from one of the shipset mods below; subscribe to the ones for the empires you want. The origins, weapon trees, research options and policies work without any of them.
+
+[b]Star Trek[/b]: Starfleet TNG Era Shipset, Klingon Shipset, Romulan Shipset, Cardassian Shipset, Dominion Shipset, Ferengi Shipset, Borg Shipset, Vulcan Shipset, Terran NX Era Shipset
+[b]Star Wars[/b]: Star Wars Empire Ships, Rebel Ships, Republic Ships, Separatist Ships, Mandalorian Ships, Sith Empire Ships, Zann Consortium Ships
+[b]Warhammer 40,000[/b]: Angels of Death, Servants of the Omnissiah, Champion of the Ruinous Powers, Necron Shipset, Warhammer 40K - Tyranids
+[b]Others[/b]: Stargate - Tauri Shipset, Wraith Shipset, Ori Shipset, Lantean Shipset; SpaceBattleshipYamato: E.D.F. ShipSet
+
+Tested alongside NSC3 and Gigastructural Engineering & More.
+
+[h2]Load order and compatibility[/h2]
+[list]
+[*]Load Starhammer [b]last[/b].
+[*]It replaces seven base-game technology files (the physics and engineering weapon files, [i]00_eng_tech.txt[/i], [i]00_nomads_dlc_tech.txt[/i] and the three repeatable files) and the main-menu layout file. A mod that replaces the same files will conflict.
+[*]Technologies from other mods that require a base-game weapon tech do not yet accept the franchise copy.
+[*]Not achievement compatible. English only.
+[*]Needs an update after each Stellaris patch that touches technology; an old version on a new patch can hide new base-game techs.
+[/list]
+
+[h2]Known limits[/h2]
+[list]
+[*]Franchise weapons use the base game's icons, effects and descriptions, with small stat differences per franchise.
+[*]Ready-made empires use base-game portraits.
+[*]Random AI empires do not pick the franchise origins.
+[*]Salvaging another tree's weapons from debris is meant to work; not yet confirmed in play.
+[/list]
+
+[h2]Source[/h2]
+https://github.com/ShanghaiNick/Stellaris---Ultra-Trek-Wars-40-Mod
+The trees are generated from the installed game by a small Python tool, so adding a franchise is one data file.
+
+[h2]Credits and rights[/h2]
+A free fan project by Sisyphus AI, with no affiliation to any rights holder. Star Trek, Star Wars, Warhammer 40,000, Stargate and Space Battleship Yamato belong to their owners; Stellaris belongs to Paradox Interactive. No other modder's files are included. Menu picture made with an AI image tool.

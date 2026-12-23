@@ -3,7 +3,7 @@
 A Stellaris mod for one giant crossover galaxy: Star Trek, Star Wars, Warhammer 40,000 and more, each
 with its own technology tree, playing in the same game as the base-game empires.
 
-Built for Stellaris 4.5. Version 0.2.3. Loads and starts a game with 78 Workshop mods; long play is untested.
+Built for Stellaris 4.6. Version 0.3.0. Loads and starts a game with 78 Workshop mods; long play is untested.
 
 ## What it does today
 
@@ -31,6 +31,8 @@ this mod does not include or copy them.
 | `data/core_lines.json` | The base-game weapon lines every franchise gets a copy of. |
 | `data/franchises/*.json` | One file per franchise: names, origin text, stat adjustments. |
 | `tools/build.py` | Generates the franchise trees from the installed game. |
+| `tools/make_menu_layout.py` | Generates the main-menu layout from the installed game. |
+| `tools/make_menu_art.py` | Builds the menu textures and the Workshop thumbnail (needs Pillow and numpy). |
 | `tools/scan_mods.py` | Reads every installed Workshop mod and writes a conflict map. |
 | `tools/pdx.py` | Small reader for Paradox script files. |
 
@@ -41,6 +43,7 @@ Needs Python 3.10 or newer, no packages.
 ```
 python tools/build.py --game "<path to Stellaris>"
 python tools/write_static_loc.py
+python tools/make_menu_layout.py --game "<path to Stellaris>"
 ```
 
 `build.py` reads the game's own technology, component and stat files and writes everything named

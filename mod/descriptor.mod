@@ -1,7 +1,8 @@
-version="0.2.3"
+version="0.3.0"
 tags={
 	"Gameplay"
 	"Technologies"
 }
 name="Starhammer"
-supported_version="v4.5.*"
+picture="thumbnail.png"
+supported_version="v4.6.*"

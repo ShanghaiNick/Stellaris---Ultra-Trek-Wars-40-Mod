@@ -157,6 +157,23 @@ def keyart_background() -> Image.Image:
     return Image.fromarray((np.clip(a, 0, 1) * 255).astype(np.uint8), "RGB")
 
 
+def thumbnail(lg: Image.Image, size: int = 512) -> Image.Image:
+    """Square Workshop thumbnail: the key art cropped to its ships, the Starhammer logo on a dark band below."""
+    src = Image.open(KEYART).convert("RGB") if KEYART.exists() else background()
+    side = src.height
+    x0 = min(max(int(src.width * 0.62 - side / 2), 0), src.width - side)
+    im = src.crop((x0, 0, x0 + side, side)).resize((size, size), Image.LANCZOS).convert("RGBA")
+    band = Image.new("RGBA", (size, size), (0, 0, 0, 0))
+    d = ImageDraw.Draw(band)
+    for i in range(140):                                   # fade to dark toward the bottom edge
+        d.line([(0, size - 140 + i), (size, size - 140 + i)], fill=(4, 6, 12, int(235 * (i / 139) ** 0.7)))
+    im = Image.alpha_composite(im, band)
+    w = size - 48
+    small = lg.resize((w, round(lg.height * w / lg.width)), Image.LANCZOS)
+    im.alpha_composite(small, ((size - w) // 2 - 6, size - small.height - 14))
+    return im.convert("RGB")
+
+
 def main() -> int:
     OUT.mkdir(parents=True, exist_ok=True)
     lg = logo()
@@ -166,6 +183,7 @@ def main() -> int:
         bg = background()
     bg.save(OUT / "starhammer_menu_bg.dds", pixel_format="DXT1")
     lg.save(OUT / "game_logo.dds")
+    thumbnail(lg).save(ROOT / "mod" / "thumbnail.png", optimize=True)
     mark = None
     if SISYPHUS_SRC.exists():          # the source logo lives outside this repository; skip if absent
         mark = sisyphus_mark()

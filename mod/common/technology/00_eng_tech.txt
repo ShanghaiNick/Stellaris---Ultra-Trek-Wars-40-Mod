@@ -2382,6 +2382,20 @@ tech_powered_exoskeletons = {
 			is_spiritualist = no
 			is_hive_empire = no
 		}
+		modifier = {
+			factor = 3
+			is_regular_empire = yes
+			is_individual_machine = no
+			NOT = {
+				has_policy_flag = robots_outlawed
+			}
+			OR = {
+				is_materialist = yes
+				NOT = {
+					has_ascension_perk = ap_engineered_evolution
+				}
+			}
+		}
 	}
 }
 
@@ -3178,10 +3192,7 @@ tech_robotic_workers = {
 		}
 		modifier = {
 			factor = 0.5
-			OR = {
-				has_ethic = "ethic_spiritualist"
-				has_ethic = "ethic_fanatic_spiritualist"
-			}
+			is_spiritualist = yes
 		}
 		modifier = {
 			factor = 2
@@ -3210,6 +3221,19 @@ tech_robotic_workers = {
 		modifier = {
 			factor = 1000
 			has_origin = origin_synthetic_fertility
+		}
+		modifier = {
+			factor = 3
+			is_regular_empire = yes
+			NOT = {
+				has_policy_flag = robots_outlawed
+			}
+			OR = {
+				is_materialist = yes
+				NOT = {
+					has_ascension_perk = ap_engineered_evolution
+				}
+			}
 		}
 	}
 }
@@ -3241,10 +3265,7 @@ tech_droid_workers = {
 		}
 		modifier = {
 			factor = 0.5
-			OR = {
-				has_ethic = "ethic_spiritualist"
-				has_ethic = "ethic_fanatic_spiritualist"
-			}
+			is_spiritualist = yes
 		}
 		modifier = {
 			factor = 2
@@ -3314,10 +3335,7 @@ tech_synthetic_workers = {
 		}
 		modifier = {
 			factor = 0.5
-			OR = {
-				has_ethic = "ethic_spiritualist"
-				has_ethic = "ethic_fanatic_spiritualist"
-			}
+			is_spiritualist = yes
 		}
 		modifier = {
 			factor = 2
@@ -3737,11 +3755,9 @@ tech_housing_1 = {
 
 	weight_modifier = {
 		factor = 1.5
-
 	}
 
 	ai_weight = {
-
 		modifier = {
 			factor = @housing_ai_tech_factor
 			pop_amount >= 10000
@@ -3780,6 +3796,10 @@ tech_housing_2 = {
 			factor = @housing_ai_tech_factor
 			pop_amount >= 10000
 		}
+		modifier = {
+			factor = 5
+			is_megacity_architects_empire = yes
+		}
 	}
 }
 
@@ -3809,6 +3829,10 @@ tech_leviathan_techgenesis = {
 
 	ai_weight = {
 		modifier = {
+			factor = 0.25
+			has_ethic = ethic_absolute_xenophobe
+		}
+		modifier = {
 			factor = 0.5
 			has_ethic = ethic_fanatic_xenophobe
 		}
@@ -3823,6 +3847,10 @@ tech_leviathan_techgenesis = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_xenophile
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_xenophile
 		}
 	}
 }

@@ -64,6 +64,10 @@ tech_lasers_2 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -74,6 +78,10 @@ tech_lasers_2 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -120,6 +128,10 @@ tech_lasers_3 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -130,6 +142,10 @@ tech_lasers_3 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -176,6 +192,10 @@ tech_lasers_4 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -186,6 +206,10 @@ tech_lasers_4 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -232,6 +256,10 @@ tech_lasers_5 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -242,6 +270,10 @@ tech_lasers_5 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -287,6 +319,10 @@ tech_energy_lance_1 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -297,6 +333,10 @@ tech_energy_lance_1 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -336,6 +376,10 @@ tech_energy_lance_2 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -346,6 +390,10 @@ tech_energy_lance_2 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -397,6 +445,10 @@ tech_plasma_1 = {
 			has_ethic = ethic_fanatic_militarist
 		}
 		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
+		modifier = {
 			factor = 0.5
 			NOT = {
 				has_technology = "tech_lasers_1"
@@ -412,6 +464,10 @@ tech_plasma_1 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -455,6 +511,10 @@ tech_plasma_2 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -465,6 +525,10 @@ tech_plasma_2 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -508,6 +572,10 @@ tech_plasma_3 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -518,6 +586,10 @@ tech_plasma_3 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -563,6 +635,10 @@ tech_arc_emitter_1 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -573,6 +649,10 @@ tech_arc_emitter_1 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -612,6 +692,10 @@ tech_arc_emitter_2 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -622,6 +706,10 @@ tech_arc_emitter_2 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -667,6 +755,10 @@ tech_disruptors_1 = {
 			has_ethic = ethic_fanatic_militarist
 		}
 		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
+		modifier = {
 			factor = 0.5
 			NOT = {
 				has_technology = "tech_lasers_1"
@@ -682,6 +774,10 @@ tech_disruptors_1 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -721,6 +817,10 @@ tech_disruptors_2 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -731,6 +831,10 @@ tech_disruptors_2 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -770,6 +874,10 @@ tech_disruptors_3 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -780,6 +888,10 @@ tech_disruptors_3 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -830,6 +942,10 @@ tech_energy_torpedoes_1 = {
 			has_ethic = ethic_fanatic_militarist
 		}
 		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
+		modifier = {
 			factor = 0.5
 			NOT = {
 				has_technology = "tech_lasers_1"
@@ -845,6 +961,10 @@ tech_energy_torpedoes_1 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -885,6 +1005,10 @@ tech_energy_torpedoes_2 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -895,6 +1019,10 @@ tech_energy_torpedoes_2 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -1033,6 +1161,10 @@ tech_extradimensional_weapon_1 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -1069,6 +1201,10 @@ tech_mining_drone_weapon_1 = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 
 		inline_script = {
 			script = ai/weapon_preference_weight
@@ -1093,6 +1229,10 @@ tech_space_cloud_weapon_1 = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
@@ -1140,6 +1280,10 @@ tech_starfire_cannon = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
 		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
+		}
 	}
 
 	ai_weight = {
@@ -1150,6 +1294,10 @@ tech_starfire_cannon = {
 		modifier = {
 			factor = 1.5
 			has_ethic = ethic_fanatic_militarist
+		}
+		modifier = {
+			factor = 1.75
+			has_ethic = ethic_absolute_militarist
 		}
 
 		inline_script = {
